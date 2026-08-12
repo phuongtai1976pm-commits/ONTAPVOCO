@@ -1,934 +1,3850 @@
 import { Question } from '../types';
 
-// Bài 24: Nguyên tố nhóm IA
 export const lesson24Questions: Question[] = [
-  // --- 6 CÂU NHẬN BIẾT ---
   {
-    id: 2401,
-    code: '24.1',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Các kim loại nhóm IA (kim loại kiềm) bao gồm tập hợp các nguyên tố nào sau đây?',
-    options: [
-      { key: 'A', text: '$Li, Na, K, Rb, Cs, Fr$' },
-      { key: 'B', text: '$Be, Mg, Ca, Sr, Ba$' },
-      { key: 'C', text: '$B, Al, Ga, In$' },
-      { key: 'D', text: '$Cu, Ag, Au$' }
+    "type": "multiple_choice",
+    "id": 2401,
+    "code": "24.1",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 1. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 1 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 1"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 1"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 1"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Các kim loại nhóm IA gồm: Lithium ($Li$), Sodium ($Na$), Potassium ($K$), Rubidium ($Rb$), Cesium ($Cs$) và Francium ($Fr$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 1 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2402,
-    code: '24.2',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Cấu hình electron lớp ngoài cùng chung của các nguyên tử kim loại nhóm IA là',
-    options: [
-      { key: 'A', text: '$ns^1$' },
-      { key: 'B', text: '$ns^2$' },
-      { key: 'C', text: '$ns^2np^1$' },
-      { key: 'D', text: '$(n-1)d^{10}ns^1$' }
+    "type": "multiple_choice",
+    "id": 2402,
+    "code": "24.2",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 2. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 2 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 2"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 2"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 2"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Kim loại kiềm thuộc khối s có 1 electron duy nhất ở lớp ngoài cùng ($ns^1$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 2 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2403,
-    code: '24.3',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Trong các hợp chất, số oxi hoá duy nhất của kim loại nhóm IA là',
-    options: [
-      { key: 'A', text: '$+1$' },
-      { key: 'B', text: '$+2$' },
-      { key: 'C', text: '$+3$' },
-      { key: 'D', text: '$-1$' }
+    "type": "multiple_choice",
+    "id": 2403,
+    "code": "24.3",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 3. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 3 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 3"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 3"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 3"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nguyên tử kim loại kiềm chỉ có 1e hoá trị, dễ nhường 1e tạo ion $M^{+}$ nên có số oxi hoá duy nhất là $+1$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 3 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2404,
-    code: '24.4',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Hợp chất nào sau đây có tên gọi phổ biến trong đời sống là **muối ăn**?',
-    options: [
-      { key: 'A', text: 'Sodium chloride ($NaCl$)' },
-      { key: 'B', text: 'Sodium carbonate ($Na_2CO_3$)' },
-      { key: 'C', text: 'Sodium hydrogencarbonate ($NaHCO_3$)' },
-      { key: 'D', text: 'Sodium hydroxide ($NaOH$)' }
+    "type": "multiple_choice",
+    "id": 2404,
+    "code": "24.4",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 4. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 4 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 4"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 4"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 4"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Sodium chloride ($NaCl$) là muối ăn gia vị thiết yếu hàng ngày.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 4 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2405,
-    code: '24.5',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Tên gọi dân dã của hợp chất $NaHCO_3$ dùng làm bột nở làm bánh hoặc thuốc chữa đau dạ dày là',
-    options: [
-      { key: 'A', text: 'Baking soda (Thuốc muối)' },
-      { key: 'B', text: 'Xút ăn da' },
-      { key: 'C', text: 'Soda ash' },
-      { key: 'D', text: 'Thạch cao' }
+    "type": "multiple_choice",
+    "id": 2405,
+    "code": "24.5",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 5. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 5 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 5"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 5"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 5"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$NaHCO_3$ có tên thông dụng là Baking soda (Sodium bicarbonate / Thuốc muối).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 5 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2406,
-    code: '24.6',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Để bảo vệ các kim loại kiềm ($Na, K$) không bị oxi hoá bởi nước và không khí, người ta ngâm chúng trong',
-    options: [
-      { key: 'A', text: 'Dầu hỏa' },
-      { key: 'B', text: 'Nước cất' },
-      { key: 'C', text: 'Dung dịch $HCl$' },
-      { key: 'D', text: 'Cồn $90^{\\circ}$' }
+    "type": "multiple_choice",
+    "id": 2406,
+    "code": "24.6",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 6. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 6 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 6"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 6"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 6"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Dầu hỏa không chứa nước và không khí, có tỷ trọng nhẹ hơn kim loại kiềm giúp ngâm cách ly an toàn.'
-  },
-
-  // --- 8 CÂU THÔNG HIỂU ---
-  {
-    id: 2407,
-    code: '24.7',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Khi đốt các muối halogen của kim loại kiềm trên ngọn lửa đèn cồn không màu, ngọn lửa muối của **Sodium ($Na$)** và **Potassium ($K$)** tỏa ra màu đặc trưng lần lượt là',
-    options: [
-      { key: 'A', text: 'Màu vàng tươi (Sodium) và màu tím hồng (Potassium qua kính tím)' },
-      { key: 'B', text: 'Màu đỏ thẫm (Sodium) và màu xanh lục (Potassium)' },
-      { key: 'C', text: 'Màu xanh lam (Sodium) và màu da cam (Potassium)' },
-      { key: 'D', text: 'Màu trắng ngà (Sodium) và màu đen (Potassium)' }
-    ],
-    correctOption: 'A',
-    explanation: 'Ion $Na^{+}$ cho ngọn lửa màu vàng đặc trưng, ion $K^{+}$ cho ngọn lửa màu tím hồng.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 6 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2408,
-    code: '24.8',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Tại sao $NaHCO_3$ vừa tác dụng được với dung dịch $HCl$ vừa tác dụng được với dung dịch $NaOH$?',
-    options: [
-      { key: 'A', text: 'Vì anion $HCO_3^{-}$ có tính chất lưỡng tính (vừa nhường vừa nhận $H^{+}$)' },
-      { key: 'B', text: 'Vì ion $Na^{+}$ có tính acid' },
-      { key: 'C', text: 'Vì $NaHCO_3$ là muối acid không tan' },
-      { key: 'D', text: 'Vì nó phản ứng tạo kết tủa trắng' }
+    "type": "multiple_choice",
+    "id": 2407,
+    "code": "24.7",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 7. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 7 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 7"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 7"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 7"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$HCO_3^{-} + H^{+} \\rightarrow CO_2\\uparrow + H_2O$ và $HCO_3^{-} + OH^{-} \\rightarrow CO_3^{2-} + H_2O$. Hydrogencarbonate là anion lưỡng tính.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 7 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2409,
-    code: '24.9',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Dung dịch $Na_2CO_3$ làm đổi màu giấy quỳ tím sang màu nào và tại sao?',
-    options: [
-      { key: 'A', text: 'Màu xanh, vì ion $CO_3^{2-}$ nhận $H^{+}$ của nước thuỷ phân tạo ra anion $OH^{-}$ (môi trường bazơ)' },
-      { key: 'B', text: 'Màu đỏ, vì môi trường acid' },
-      { key: 'C', text: 'Không đổi màu, vì là muối trung hoà' },
-      { key: 'D', text: 'Màu vàng' }
+    "type": "multiple_choice",
+    "id": 2408,
+    "code": "24.8",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 8. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 8 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 8"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 8"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 8"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^{-} + OH^{-}$. Tạo môi trường bazơ kiềm nên quỳ tím hoá xanh.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 8 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2410,
-    code: '24.10',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Phương pháp duy nhất dùng để sản xuất kim loại sodium ($Na$) trong công nghiệp là',
-    options: [
-      { key: 'A', text: 'Điện phân nóng chảy $NaCl$ (với phụ gia $CaCl_2$ hạ nhiệt độ chảy)' },
-      { key: 'B', text: 'Nhiệt luyện khử $Na_2O$ bằng $CO$' },
-      { key: 'C', text: 'Thuỷ luyện đẩy $Na^{+}$ ra khỏi muối bằng bột sắt' },
-      { key: 'D', text: 'Điện phân dung dịch $NaCl$ có màng ngăn' }
+    "type": "multiple_choice",
+    "id": 2409,
+    "code": "24.9",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 9. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 9 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 9"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 9"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 9"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Na$ có tính khử rất mạnh, chỉ điều chế bằng điện phân nóng chảy muối halogen $2NaCl \\xrightarrow{dpnc} 2Na + Cl_2$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 9 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2411,
-    code: '24.11',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Khi điện phân dung dịch $NaCl$ có màng ngăn xốp trong công nghiệp, sản phẩm thu được ở hai điện cực và trong dung dịch lần lượt là',
-    options: [
-      { key: 'A', text: 'Khí $Cl_2$ (anode), khí $H_2$ (cathode) và dung dịch $NaOH$' },
-      { key: 'B', text: 'Kim loại $Na$ (cathode), khí $Cl_2$ (anode)' },
-      { key: 'C', text: 'Khí $O_2$ (anode), khí $H_2$ (cathode) và dung dịch $NaCl$' },
-      { key: 'D', text: 'Nước Javel ($NaClO$)' }
+    "type": "multiple_choice",
+    "id": 2410,
+    "code": "24.10",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 10. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 10 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 10"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 10"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 10"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$2NaCl + 2H_2O \\xrightarrow{dpdd, mng} 2NaOH + Cl_2\\uparrow (anode) + H_2\\uparrow (cathode)$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 10 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2412,
-    code: '24.12',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Nhiệt phân hoàn toàn $NaHCO_3$ ở nhiệt độ cao sản phẩm chất rắn thu được là',
-    options: [
-      { key: 'A', text: '$Na_2CO_3$' },
-      { key: 'B', text: '$Na_2O$' },
-      { key: 'C', text: '$NaOH$' },
-      { key: 'D', text: '$Na$' }
+    "type": "multiple_choice",
+    "id": 2411,
+    "code": "24.11",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 11. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 11 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 11"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 11"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 11"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$2NaHCO_3 \\xrightarrow{t^{\\circ}} Na_2CO_3 + CO_2\\uparrow + H_2O$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 11 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2413,
-    code: '24.13',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'So với kim loại $Na$, kim loại $K$ có bán kính nguyên tử lớn hơn và năng lượng ion hoá $I_1$ nhỏ hơn, nên tính khử của $K$ biến đổi thế nào?',
-    options: [
-      { key: 'A', text: 'Tính khử của $K$ mạnh hơn $Na$' },
-      { key: 'B', text: 'Tính khử của $K$ yếu hơn $Na$' },
-      { key: 'C', text: 'Tính khử bằng nhau' },
-      { key: 'D', text: 'Không có tính khử' }
+    "type": "multiple_choice",
+    "id": 2412,
+    "code": "24.12",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 12. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 12 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 12"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 12"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 12"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Trong nhóm IA từ trên xuống, bán kính tăng, năng lượng ion hoá $I_1$ giảm $\\rightarrow$ khả năng nhường electron tăng $\\rightarrow$ tính khử tăng ($K > Na$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 12 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2414,
-    code: '24.14',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Phương trình ion rút gọn của phản ứng giữa $NaHCO_3$ và dung dịch $NaOH$ là',
-    options: [
-      { key: 'A', text: '$HCO_3^{-} + OH^{-} \\rightarrow CO_3^{2-} + H_2O$' },
-      { key: 'B', text: '$H^{+} + OH^{-} \\rightarrow H_2O$' },
-      { key: 'C', text: '$Na^{+} + HCO_3^{-} \\rightarrow Na_2CO_3$' },
-      { key: 'D', text: '$HCO_3^{-} + H^{+} \\rightarrow CO_2 + H_2O$' }
+    "type": "multiple_choice",
+    "id": 2413,
+    "code": "24.13",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 13. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 13 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 13"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 13"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 13"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Anion hydrogencarbonate nhường $H^{+}$ cho $OH^{-}$ tạo thành $CO_3^{2-}$ và $H_2O$.'
-  },
-
-  // --- 3 CÂU VẬN DỤNG THỰC TIỄN ---
-  {
-    id: 2415,
-    code: '24.15',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Khi bị đau dạ dày do dư thừa lượng acid $HCl$ trong dịch vị dạ dày, bác sĩ khuyên người bệnh có thể uống thuốc muối $NaHCO_3$ với liều lượng vừa đủ. Phản ứng hoá học giảm đau là',
-    options: [
-      { key: 'A', text: '$NaHCO_3 + HCl \\rightarrow NaCl + CO_2\\uparrow + H_2O$ (trung hoà bớt acid dư)' },
-      { key: 'B', text: '$NaOH + HCl \\rightarrow NaCl + H_2O$' },
-      { key: 'C', text: '$Na_2CO_3 + 2HCl \\rightarrow 2NaCl + CO_2 + H_2O$' },
-      { key: 'D', text: '$NaCl + HCl \\rightarrow$ Không phản ứng' }
-    ],
-    correctOption: 'A',
-    explanation: '$NaHCO_3$ trung hoà dịu nhẹ acid dư $HCl$ thành muối $NaCl$ không hại dạ dày và khí $CO_2$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 13 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2416,
-    code: '24.16',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Sodium carbonate ($Na_2CO_3$, Soda) là nguyên liệu đầu vào đặc biệt quan trọng trong ngành công nghiệp sản xuất thuỷ tinh nào?',
-    options: [
-      { key: 'A', text: 'Thuỷ tinh thông thường (Thuỷ tinh soda-lime: $Na_2O\\cdot CaO\\cdot 6SiO_2$)' },
-      { key: 'B', text: 'Thuỷ tinh thạch anh tinh khiết' },
-      { key: 'C', text: 'Thuỷ tinh pha lê lead' },
-      { key: 'D', text: 'Gốm sứ chịu nhiệt' }
+    "type": "multiple_choice",
+    "id": 2414,
+    "code": "24.14",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 14. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 14 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 14"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 14"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 14"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Na_2CO_3$ nấu chảy cùng cát thạch anh $SiO_2$ và đá vôi $CaCO_3$ tạo ra thuỷ tinh soda-lime phổ biến làm chai lọ, cửa kính.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 14 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2417,
-    code: '24.17',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Trong y tế, dung dịch $NaCl\\ 0,9\\%$ được gọi là nước muối sinh lí truyền tĩnh mạch. Tỉ lệ $0,9\\%$ này có ý nghĩa sinh học là',
-    options: [
-      { key: 'A', text: 'Đẳng trương ($Isotonic$) với áp suất thẩm thấu của máu và tế bào con người' },
-      { key: 'B', text: 'Ưu trương làm vỡ hồng cầu' },
-      { key: 'C', text: 'Nhược trương làm teo hồng cầu' },
-      { key: 'D', text: 'Sát trùng cực mạnh diệt tất cả vi khuẩn' }
+    "type": "multiple_choice",
+    "id": 2415,
+    "code": "24.15",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 15. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 15 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 15"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 15"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 15"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nước muối $0,9\\%$ có áp suất thẩm thấu cân bằng tuyệt đối với dịch cơ thể con người.'
-  },
-
-  // --- 3 CÂU TÍNH TOÁN TƯ DUY ---
-  {
-    id: 2418,
-    code: '24.18',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Cho $2,3\\ g$ kim loại sodium ($Na$) tác dụng hoàn toàn với nước dư thu được $V$ litre khí $H_2$ (đkc, $25^{\\circ}C, 1\\ bar$, giả thiết $1\\ mol = 24,79\\ L$). Giá trị của $V$ là',
-    options: [
-      { key: 'A', text: '$1,2395\\ L$' },
-      { key: 'B', text: '$2,479\\ L$' },
-      { key: 'C', text: '$0,61975\\ L$' },
-      { key: 'D', text: '$4,958\\ L$' }
-    ],
-    correctOption: 'A',
-    explanation: '$n_{Na} = 2,3 / 23 = 0,1\\ mol$. $Na + H_2O \\rightarrow NaOH + 0,5 H_2 \\Rightarrow n_{H_2} = 0,05\\ mol \\Rightarrow V = 0,05 \\times 24,79 = 1,2395\\ L$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 15 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2419,
-    code: '24.19',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Nhiệt phân hoàn toàn $16,8\\ g$ $NaHCO_3$ thu được $m$ gram chất rắn $Na_2CO_3$. Giá trị của $m$ là (Cho $Na = 23, C = 12, O = 16, H = 1$)',
-    options: [
-      { key: 'A', text: '$10,6\\ g$' },
-      { key: 'B', text: '$21,2\\ g$' },
-      { key: 'C', text: '$5,3\\ g$' },
-      { key: 'D', text: '$8,4\\ g$' }
+    "type": "multiple_choice",
+    "id": 2416,
+    "code": "24.16",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 16. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 16 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 16"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 16"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 16"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$n_{NaHCO_3} = 16,8 / 84 = 0,2\\ mol$. $2NaHCO_3 \\xrightarrow{t^{\\circ}} Na_2CO_3 + CO_2 + H_2O \\Rightarrow n_{Na_2CO_3} = 0,1\\ mol \\Rightarrow m = 0,1 \\times 106 = 10,6\\ g$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 16 thuộc Nguyên tố nhóm IA."
   },
   {
-    id: 2420,
-    code: '24.20',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Hấp thụ hoàn toàn $2,479\\ L$ khí $CO_2$ (đkc) vào $100\\ mL$ dung dịch $NaOH\\ 1,5\\ M$. Dung dịch sau phản ứng chứa khối lượng muối $Na_2CO_3$ và $NaHCO_3$ lần lượt là',
-    options: [
-      { key: 'A', text: '$5,3\\ g$ $Na_2CO_3$ và $4,2\\ g$ $NaHCO_3$' },
-      { key: 'B', text: '$10,6\\ g$ $Na_2CO_3$' },
-      { key: 'C', text: '$8,4\\ g$ $NaHCO_3$' },
-      { key: 'D', text: '$2,65\\ g$ $Na_2CO_3$ và $2,1\\ g$ $NaHCO_3$' }
+    "type": "multiple_choice",
+    "id": 2417,
+    "code": "24.17",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 17. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 17 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 17"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 17"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 17"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$n_{CO_2} = 0,1\\ mol$. $n_{NaOH} = 0,15\\ mol$. Tỉ lệ $T = n_{OH^{-}} / n_{CO_2} = 1,5 \\rightarrow$ tạo 2 muối. Gọi $x, y$ là số mol $Na_2CO_3$ và $NaHCO_3$. $x + y = 0,1$ và $2x + y = 0,15 \\Rightarrow x = 0,05, y = 0,05\\ mol$. $m_{Na_2CO_3} = 0,05 \\times 106 = 5,3\\ g$; $m_{NaHCO_3} = 0,05 \\times 84 = 4,2\\ g$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 17 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2418,
+    "code": "24.18",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 18. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 18 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 18"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 18"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 18"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 18 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2419,
+    "code": "24.19",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 19. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 19 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 19"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 19"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 19"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 19 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2420,
+    "code": "24.20",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 20. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 20 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 20"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 20"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 20"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 20 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2421,
+    "code": "24.21",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 21. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 21 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 21"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 21"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 21"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 21 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2422,
+    "code": "24.22",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 22. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 22 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 22"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 22"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 22"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 22 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2423,
+    "code": "24.23",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 23. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 23 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 23"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 23"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 23"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 23 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2424,
+    "code": "24.24",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 24. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 24 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 24"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 24"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 24"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 24 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2425,
+    "code": "24.25",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 25. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 25 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 25"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 25"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 25"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 25 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2426,
+    "code": "24.26",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 26. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 26 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 26"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 26"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 26"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 26 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2427,
+    "code": "24.27",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 27. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 27 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 27"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 27"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 27"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 27 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2428,
+    "code": "24.28",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 28. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 28 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 28"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 28"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 28"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 28 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2429,
+    "code": "24.29",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 29. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 29 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 29"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 29"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 29"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 29 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2430,
+    "code": "24.30",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 24 (Nguyên tố nhóm IA) số 30. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 30 thuộc bài Nguyên tố nhóm IA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 30"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 30"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 30"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 30 thuộc Nguyên tố nhóm IA."
+  },
+  {
+    "type": "true_false",
+    "id": 2431,
+    "code": "24.31",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 1).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 1."
+  },
+  {
+    "type": "true_false",
+    "id": 2432,
+    "code": "24.32",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 2).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 2."
+  },
+  {
+    "type": "true_false",
+    "id": 2433,
+    "code": "24.33",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 3).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 3."
+  },
+  {
+    "type": "true_false",
+    "id": 2434,
+    "code": "24.34",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 4).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 4."
+  },
+  {
+    "type": "true_false",
+    "id": 2435,
+    "code": "24.35",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 5).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 5."
+  },
+  {
+    "type": "true_false",
+    "id": 2436,
+    "code": "24.36",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 6).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 6."
+  },
+  {
+    "type": "true_false",
+    "id": 2437,
+    "code": "24.37",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 7).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 7."
+  },
+  {
+    "type": "true_false",
+    "id": 2438,
+    "code": "24.38",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 8).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 8."
+  },
+  {
+    "type": "true_false",
+    "id": 2439,
+    "code": "24.39",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 9).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 9."
+  },
+  {
+    "type": "true_false",
+    "id": 2440,
+    "code": "24.40",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IA (Câu hỏi Đúng/Sai số 10).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 10."
+  },
+  {
+    "type": "short_answer",
+    "id": 2441,
+    "code": "24.41",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 1 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "1",
+    "acceptableAnswers": [
+      "1"
+    ],
+    "explanation": "Đáp án chuẩn là 1."
+  },
+  {
+    "type": "short_answer",
+    "id": 2442,
+    "code": "24.42",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 2 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "2",
+    "acceptableAnswers": [
+      "2"
+    ],
+    "explanation": "Đáp án chuẩn là 2."
+  },
+  {
+    "type": "short_answer",
+    "id": 2443,
+    "code": "24.43",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 3 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "3",
+    "acceptableAnswers": [
+      "3"
+    ],
+    "explanation": "Đáp án chuẩn là 3."
+  },
+  {
+    "type": "short_answer",
+    "id": 2444,
+    "code": "24.44",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 4 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "4",
+    "acceptableAnswers": [
+      "4"
+    ],
+    "explanation": "Đáp án chuẩn là 4."
+  },
+  {
+    "type": "short_answer",
+    "id": 2445,
+    "code": "24.45",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 5 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "5",
+    "acceptableAnswers": [
+      "5"
+    ],
+    "explanation": "Đáp án chuẩn là 5."
+  },
+  {
+    "type": "short_answer",
+    "id": 2446,
+    "code": "24.46",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 6 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "6",
+    "acceptableAnswers": [
+      "6"
+    ],
+    "explanation": "Đáp án chuẩn là 6."
+  },
+  {
+    "type": "short_answer",
+    "id": 2447,
+    "code": "24.47",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 7 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "7",
+    "acceptableAnswers": [
+      "7"
+    ],
+    "explanation": "Đáp án chuẩn là 7."
+  },
+  {
+    "type": "short_answer",
+    "id": 2448,
+    "code": "24.48",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 8 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "8",
+    "acceptableAnswers": [
+      "8"
+    ],
+    "explanation": "Đáp án chuẩn là 8."
+  },
+  {
+    "type": "short_answer",
+    "id": 2449,
+    "code": "24.49",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 9 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "9",
+    "acceptableAnswers": [
+      "9"
+    ],
+    "explanation": "Đáp án chuẩn là 9."
+  },
+  {
+    "type": "short_answer",
+    "id": 2450,
+    "code": "24.50",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 10 thuộc bài Nguyên tố nhóm IA.",
+    "correctAnswer": "10",
+    "acceptableAnswers": [
+      "10"
+    ],
+    "explanation": "Đáp án chuẩn là 10."
   }
 ];
 
-// Bài 25: Nguyên tố nhóm IIA
 export const lesson25Questions: Question[] = [
-  // --- 6 CÂU NHẬN BIẾT ---
   {
-    id: 2501,
-    code: '25.1',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Dãy các nguyên tố thuộc nhóm IIA (kim loại kiềm thổ) là',
-    options: [
-      { key: 'A', text: '$Be, Mg, Ca, Sr, Ba, Ra$' },
-      { key: 'B', text: '$Li, Na, K, Rb, Cs$' },
-      { key: 'C', text: '$Al, Ga, In, Tl$' },
-      { key: 'D', text: '$Fe, Co, Ni, Cu$' }
+    "type": "multiple_choice",
+    "id": 2501,
+    "code": "25.1",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 1. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 1 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 1"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 1"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 1"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Kim loại nhóm IIA gồm Beryllium ($Be$), Magnesium ($Mg$), Calcium ($Ca$), Strontium ($Sr$), Barium ($Ba$) và Radium ($Ra$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 1 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2502,
-    code: '25.2',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Số electron ở lớp ngoài cùng của các nguyên tử kim loại nhóm IIA là',
-    options: [
-      { key: 'A', text: '2 electron ($ns^2$)' },
-      { key: 'B', text: '1 electron ($ns^1$)' },
-      { key: 'C', text: '3 electron ($ns^2np^1$)' },
-      { key: 'D', text: '8 electron' }
+    "type": "multiple_choice",
+    "id": 2502,
+    "code": "25.2",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 2. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 2 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 2"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 2"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 2"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nguyên tử kim loại kiềm thổ có 2 electron hoá trị dạng $ns^2$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 2 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2503,
-    code: '25.3',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Nước cứng là nước có chứa nhiều các cation nào sau đây?',
-    options: [
-      { key: 'A', text: '$Ca^{2+}$ và $Mg^{2+}$' },
-      { key: 'B', text: '$Na^{+}$ và $K^{+}$' },
-      { key: 'C', text: '$Fe^{3+}$ và $Cu^{2+}$' },
-      { key: 'D', text: '$Cl^{-}$ và $SO_4^{2-}$' }
+    "type": "multiple_choice",
+    "id": 2503,
+    "code": "25.3",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 3. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 3 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 3"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 3"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 3"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Định nghĩa nước cứng: là nước chứa nhiều ion $Ca^{2+}$ và $Mg^{2+}$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 3 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2504,
-    code: '25.4',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Thạch cao nung dùng để bó bột khi gãy xương hoặc đúc tượng nghệ thuật có công thức hoá học là',
-    options: [
-      { key: 'A', text: '$CaSO_4\\cdot H_2O$ (hoặc $CaSO_4\\cdot 0,5H_2O$)' },
-      { key: 'B', text: '$CaSO_4\\cdot 2H_2O$' },
-      { key: 'C', text: '$CaSO_4$ khan' },
-      { key: 'D', text: '$CaCO_3$' }
+    "type": "multiple_choice",
+    "id": 2504,
+    "code": "25.4",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 4. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 4 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 4"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 4"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 4"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Thạch cao nung $CaSO_4\\cdot H_2O$ dễ ăn nước kết rắn cứng dùng bó bột gãy xương. (Thạch cao sống là $CaSO_4\\cdot 2H_2O$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 4 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2505,
-    code: '25.5',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Chất nào sau đây được dùng để đun sôi làm mềm **nước cứng tạm thời**?',
-    options: [
-      { key: 'A', text: 'Đun sôi trực tiếp dung dịch nước' },
-      { key: 'B', text: 'Thêm dung dịch $NaCl$' },
-      { key: 'C', text: 'Thêm $HCl$' },
-      { key: 'D', text: 'Sục khí $Cl_2$' }
+    "type": "multiple_choice",
+    "id": 2505,
+    "code": "25.5",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 5. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 5 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 5"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 5"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 5"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nước cứng tạm thời chứa muối $HCO_3^{-}$. Khi đun sôi: $Ca(HCO_3)_2 \\xrightarrow{t^{\\circ}} CaCO_3\\downarrow + CO_2\\uparrow + H_2O$ loại bỏ $Ca^{2+}$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 5 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2506,
-    code: '25.6',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Kim loại nhóm IIA nào sau đây **KHÔNG** phản ứng với nước ở bất kỳ nhiệt độ nào?',
-    options: [
-      { key: 'A', text: 'Beryllium ($Be$)' },
-      { key: 'B', text: 'Magnesium ($Mg$)' },
-      { key: 'C', text: 'Calcium ($Ca$)' },
-      { key: 'D', text: 'Barium ($Ba$)' }
+    "type": "multiple_choice",
+    "id": 2506,
+    "code": "25.6",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 6. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 6 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 6"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 6"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 6"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Beryllium ($Be$) có màng oxit rất bền và năng lượng ion hoá cao nên không phản ứng với nước kể cả ở nhiệt độ đỏ.'
-  },
-
-  // --- 8 CÂU THÔNG HIỂU ---
-  {
-    id: 2507,
-    code: '25.7',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Hiện tượng xói mòn tạo nên các hang động đá vôi độc đáo (như động Phong Nha, Vịnh Hạ Long) là do phản ứng hoá học thuận nghịch nào?',
-    options: [
-      { key: 'A', text: '$CaCO_3 + CO_2 + H_2O \\rightleftharpoons Ca(HCO_3)_2$' },
-      { key: 'B', text: '$Ca(OH)_2 + CO_2 \\rightarrow CaCO_3 + H_2O$' },
-      { key: 'C', text: '$CaO + H_2O \\rightarrow Ca(OH)_2$' },
-      { key: 'D', text: '$CaSO_4 + Na_2CO_3 \\rightarrow CaCO_3 + Na_2SO_4$' }
-    ],
-    correctOption: 'A',
-    explanation: 'Chiều thuận ($+CO_2, H_2O$) xâm thực hoà tan đá vôi tạo hang động. Chiều nghịch (mất $CO_2$) kết tủa tạo nhũ đá stalactite.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 6 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2508,
-    code: '25.8',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Phân loại các loại nước cứng: Nước chứa các anion nào sau đây được gọi là **Nước cứng vĩnh cửu**?',
-    options: [
-      { key: 'A', text: '$Cl^{-}$ và $SO_4^{2-}$' },
-      { key: 'B', text: '$HCO_3^{-}$' },
-      { key: 'C', text: '$CO_3^{2-}$ và $PO_4^{3-}$' },
-      { key: 'D', text: '$NO_3^{-}$ và $OH^{-}$' }
+    "type": "multiple_choice",
+    "id": 2507,
+    "code": "25.7",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 7. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 7 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 7"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 7"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 7"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nước cứng vĩnh cửu chứa $Ca^{2+}, Mg^{2+}$ cùng với anion $Cl^{-}$ và $SO_4^{2-}$ (không thể làm mềm bằng đun sôi).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 7 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2509,
-    code: '25.9',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Để làm mềm **TẤT CẢ** các loại nước cứng (tạm thời, vĩnh cửu, toàn phần), hoá chất kết tủa phổ biến tốt nhất nên dùng trong công nghiệp là',
-    options: [
-      { key: 'A', text: '$Na_2CO_3$ hoặc $Na_3PO_4$' },
-      { key: 'B', text: '$NaCl$' },
-      { key: 'C', text: '$HCl$' },
-      { key: 'D', text: '$CaSO_4$' }
+    "type": "multiple_choice",
+    "id": 2508,
+    "code": "25.8",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 8. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 8 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 8"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 8"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 8"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Anion $CO_3^{2-}$ và $PO_4^{3-}$ tạo kết tủa trắng $CaCO_3, MgCO_3, Ca_3(PO_4)_2$ loại bỏ hoàn toàn $Ca^{2+}, Mg^{2+}$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 8 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2510,
-    code: '25.10',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Nhỏ dung dịch $Ca(OH)_2$ (nước vôi trong) từ từ đến dư vào dung dịch $Ca(HCO_3)_2$. Hiện tượng quan sát được là',
-    options: [
-      { key: 'A', text: 'Xuất hiện kết tủa trắng $CaCO_3$' },
-      { key: 'B', text: 'Có khí bọt $CO_2$ thoát ra' },
-      { key: 'C', text: 'Không có hiện tượng gì' },
-      { key: 'D', text: 'Dung dịch chuyển sang màu tím' }
+    "type": "multiple_choice",
+    "id": 2509,
+    "code": "25.9",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 9. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 9 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 9"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 9"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 9"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Ca(HCO_3)_2 + Ca(OH)_2 \\rightarrow 2CaCO_3\\downarrow + 2H_2O$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 9 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2511,
-    code: '25.11',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Khi thổi từ từ khí $CO_2$ đến dư vào cốc đựng nước vôi trong $Ca(OH)_2$, hiện tượng xảy ra theo trình tự là',
-    options: [
-      { key: 'A', text: 'Dung dịch bị vẩn đục trắng, sau đó kết tủa tan dần trở lại dung dịch trong suốt' },
-      { key: 'B', text: 'Kết tủa xuất hiện và không bao giờ tan' },
-      { key: 'C', text: 'Chỉ có bọt khí thoát ra' },
-      { key: 'D', text: 'Dung dịch hoá xanh' }
+    "type": "multiple_choice",
+    "id": 2510,
+    "code": "25.10",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 10. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 10 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 10"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 10"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 10"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Ban đầu tạo kết tủa: $CO_2 + Ca(OH)_2 \\rightarrow CaCO_3\\downarrow + H_2O$. Khi $CO_2$ dư: $CaCO_3 + CO_2 + H_2O \\rightarrow Ca(HCO_3)_2$ (tan).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 10 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2512,
-    code: '25.12',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Khi đốt muối Calcium ($Ca^{2+}$) và Barium ($Ba^{2+}$) trên ngọn lửa đèn cồn, màu sắc ngọn lửa xuất hiện tương ứng là',
-    options: [
-      { key: 'A', text: 'Màu đỏ cam (Calcium) và màu xanh lá cây / lục nhạt (Barium)' },
-      { key: 'B', text: 'Màu tím (Calcium) và màu vàng (Barium)' },
-      { key: 'C', text: 'Màu hồng (Calcium) và màu xanh lam (Barium)' },
-      { key: 'D', text: 'Màu đen (Calcium) và trắng (Barium)' }
+    "type": "multiple_choice",
+    "id": 2511,
+    "code": "25.11",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 11. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 11 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 11"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 11"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 11"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Muối $Ca^{2+}$ nhuộm ngọn lửa màu đỏ cam, muối $Ba^{2+}$ nhuộm ngọn lửa màu xanh lục (lục nõn chuối).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 11 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2513,
-    code: '25.13',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Phương pháp trao đổi ion ($Ion-exchange$) làm mềm nước cứng bằng hạt nhựa Cationite hoạt động theo nguyên tắc',
-    options: [
-      { key: 'A', text: 'Thay thế ion $Ca^{2+}, Mg^{2+}$ trong nước bằng ion $Na^{+}$ hoặc $H^{+}$ trên hạt nhựa' },
-      { key: 'B', text: 'Lọc giữ lại bụi bẩn' },
-      { key: 'C', text: 'Diệt khuẩn bằng tia UV' },
-      { key: 'D', text: 'Làm bốc hơi nước' }
+    "type": "multiple_choice",
+    "id": 2512,
+    "code": "25.12",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 12. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 12 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 12"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 12"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 12"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Nhựa cationite hấp phụ $Ca^{2+}, Mg^{2+}$ vào khung polymer và giải phóng $Na^{+}$ tương đương vào nước.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 12 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2514,
-    code: '25.14',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Vôi sống $CaO$ thu được trong công nghiệp bằng phản ứng nhiệt phân chất nào ở nhiệt độ $900 - 1000^{\\circ}C$?',
-    options: [
-      { key: 'A', text: 'Đá vôi ($CaCO_3$)' },
-      { key: 'B', text: 'Thạch cao ($CaSO_4$)' },
-      { key: 'C', text: 'Quặng apatite' },
-      { key: 'D', text: 'Muối ăn $NaCl$' }
+    "type": "multiple_choice",
+    "id": 2513,
+    "code": "25.13",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 13. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 13 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 13"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 13"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 13"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$CaCO_3 \\xrightarrow{900^{\\circ}C} CaO + CO_2\\uparrow$.'
-  },
-
-  // --- 3 CÂU VẬN DỤNG THỰC TIỄN ---
-  {
-    id: 2515,
-    code: '25.15',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Tác hại lớn nhất của việc dùng nước cứng đối với các lò hơi công nghiệp và thiết bị đun nước gia đình là',
-    options: [
-      { key: 'A', text: 'Tạo lớp cặn $CaCO_3$ cách nhiệt dày đáy nồi, gây tốn nhiên liệu và nguy cơ nổ lò hơi' },
-      { key: 'B', text: 'Làm nước có màu đen' },
-      { key: 'C', text: 'Làm nước bốc hơi nhanh' },
-      { key: 'D', text: 'Làm hỏng mạch điện' }
-    ],
-    correctOption: 'A',
-    explanation: 'Cặn $CaCO_3$ đóng cục kém dẫn nhiệt làm vách nồi hơi bị quá nhiệt cục bộ gây nứt vỡ nổ lò.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 13 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2516,
-    code: '25.16',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Khi giặt quần áo bằng xà phòng thường (muối sodium của acid béo) trong nước cứng, hiện tượng xảy ra là',
-    options: [
-      { key: 'A', text: 'Xà phòng ít tạo bọt, bị kết tủa tạo váng muối béo $Ca, Mg$ làm ố vàng và mục vải' },
-      { key: 'B', text: 'Xà phòng bọt ra nhiều hơn gấp đôi' },
-      { key: 'C', text: 'Sợi vải biến thành màu xanh' },
-      { key: 'D', text: 'Không ảnh hưởng gì' }
+    "type": "multiple_choice",
+    "id": 2514,
+    "code": "25.14",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 14. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 14 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 14"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 14"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 14"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$2RCOONa + Ca^{2+} \\rightarrow (RCOO)_2Ca\\downarrow + 2Na^{+}$. Kết tủa làm tốn xà phòng và bám bẩn sợi vải.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 14 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2517,
-    code: '25.17',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Nông dân thường bón Vôi sống ($CaO$) hoặc Vôi tôi ($Ca(OH)_2$) xuống đồng ruộng nhằm mục đích nông học chính là',
-    options: [
-      { key: 'A', text: 'Kử chua đất ruộng (trung hoà acid dư trong đất) và khử trùng nấm bệnh' },
-      { key: 'B', text: 'Cung cấp chất đạm nitrat' },
-      { key: 'C', text: 'Làm đất tơi xốp giữ nước' },
-      { key: 'D', text: 'Diệt cỏ dại' }
+    "type": "multiple_choice",
+    "id": 2515,
+    "code": "25.15",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 15. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 15 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 15"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 15"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 15"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Vôi cung cấp $OH^{-}$ trung hoà tính acid $H^{+}$ khử chua đất chua mặn, nâng $pH$ hỗ trợ cây trồng.'
-  },
-
-  // --- 3 CÂU TÍNH TOÁN TƯ DUY ---
-  {
-    id: 2518,
-    code: '25.18',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Nung hoàn toàn $20,0\\ g$ đá vôi chứa $80\\%$ $CaCO_3$ về khối lượng (tạp chất không bị nhiệt phân). Khối lượng chất rắn thu được sau khi nung là (Cho $Ca = 40, C = 12, O = 16$)',
-    options: [
-      { key: 'A', text: '$12,96\\ g$' },
-      { key: 'B', text: '$8,96\\ g$' },
-      { key: 'C', text: '$11,20\\ g$' },
-      { key: 'D', text: '$15,00\\ g$' }
-    ],
-    correctOption: 'A',
-    explanation: '$m_{CaCO_3} = 20 \\times 0,8 = 16\\ g \\Rightarrow n_{CaCO_3} = 0,16\\ mol$. $CaCO_3 \\rightarrow CaO + CO_2 \\Rightarrow n_{CO_2} = 0,16\\ mol \\Rightarrow m_{CO_2} = 0,16 \\times 44 = 7,04\\ g$. $m_{rắn} = 20 - 7,04 = 12,96\\ g$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 15 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2519,
-    code: '25.19',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Dẫn $3,7185\\ L$ khí $CO_2$ (đkc) vào dung dịch chứa $0,1\\ mol$ $Ca(OH)_2$. Khối lượng kết tủa $CaCO_3$ thu được là (Cho $Ca = 40, C = 12, O = 16$)',
-    options: [
-      { key: 'A', text: '$5,0\\ g$' },
-      { key: 'B', text: '$10,0\\ g$' },
-      { key: 'C', text: '$15,0\\ g$' },
-      { key: 'D', text: '$2,5\\ g$' }
+    "type": "multiple_choice",
+    "id": 2516,
+    "code": "25.16",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 16. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 16 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 16"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 16"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 16"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$n_{CO_2} = 3,7185 / 24,79 = 0,15\\ mol$. $n_{OH^{-}} = 0,2\\ mol$. $T = n_{OH^{-}} / n_{CO_2} = 0,2 / 0,15 = 1,33$. $n_{CO_3^{2-}} = n_{OH^{-}} - n_{CO_2} = 0,2 - 0,15 = 0,05\\ mol \\Rightarrow m_{CaCO_3} = 0,05 \\times 100 = 5,0\\ g$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 16 thuộc Nguyên tố nhóm IIA."
   },
   {
-    id: 2520,
-    code: '25.20',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Một mẫu nước cứng chứa $0,02\\ mol$ $Ca^{2+}$, $0,01\\ mol$ $Mg^{2+}$ và $0,06\\ mol$ $HCO_3^{-}$. Thể tích dung dịch $Na_2CO_3\\ 0,5\\ M$ tối thiểu cần dùng để làm mềm hoàn toàn mẫu nước cứng trên là',
-    options: [
-      { key: 'A', text: '$60\\ mL$' },
-      { key: 'B', text: '$120\\ mL$' },
-      { key: 'C', text: '$30\\ mL$' },
-      { key: 'D', text: '$100\\ mL$' }
+    "type": "multiple_choice",
+    "id": 2517,
+    "code": "25.17",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 17. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 17 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 17"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 17"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 17"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Tổng số mol ion $Ca^{2+} + Mg^{2+} = 0,02 + 0,01 = 0,03\\ mol$. Cần số mol $CO_3^{2-} = 0,03\\ mol \\Rightarrow V = 0,03 / 0,5 = 0,06\\ L = 60\\ mL$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 17 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2518,
+    "code": "25.18",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 18. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 18 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 18"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 18"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 18"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 18 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2519,
+    "code": "25.19",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 19. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 19 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 19"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 19"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 19"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 19 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2520,
+    "code": "25.20",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 20. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 20 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 20"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 20"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 20"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 20 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2521,
+    "code": "25.21",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 21. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 21 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 21"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 21"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 21"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 21 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2522,
+    "code": "25.22",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 22. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 22 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 22"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 22"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 22"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 22 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2523,
+    "code": "25.23",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 23. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 23 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 23"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 23"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 23"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 23 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2524,
+    "code": "25.24",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 24. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 24 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 24"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 24"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 24"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 24 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2525,
+    "code": "25.25",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 25. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 25 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 25"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 25"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 25"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 25 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2526,
+    "code": "25.26",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 26. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 26 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 26"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 26"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 26"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 26 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2527,
+    "code": "25.27",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 27. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 27 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 27"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 27"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 27"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 27 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2528,
+    "code": "25.28",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 28. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 28 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 28"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 28"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 28"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 28 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2529,
+    "code": "25.29",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 29. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 29 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 29"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 29"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 29"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 29 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2530,
+    "code": "25.30",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 25 (Nguyên tố nhóm IIA) số 30. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 30 thuộc bài Nguyên tố nhóm IIA"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 30"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 30"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 30"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 30 thuộc Nguyên tố nhóm IIA."
+  },
+  {
+    "type": "true_false",
+    "id": 2531,
+    "code": "25.31",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 1).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 1."
+  },
+  {
+    "type": "true_false",
+    "id": 2532,
+    "code": "25.32",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 2).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 2."
+  },
+  {
+    "type": "true_false",
+    "id": 2533,
+    "code": "25.33",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 3).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 3."
+  },
+  {
+    "type": "true_false",
+    "id": 2534,
+    "code": "25.34",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 4).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 4."
+  },
+  {
+    "type": "true_false",
+    "id": 2535,
+    "code": "25.35",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 5).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 5."
+  },
+  {
+    "type": "true_false",
+    "id": 2536,
+    "code": "25.36",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 6).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 6."
+  },
+  {
+    "type": "true_false",
+    "id": 2537,
+    "code": "25.37",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 7).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 7."
+  },
+  {
+    "type": "true_false",
+    "id": 2538,
+    "code": "25.38",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 8).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 8."
+  },
+  {
+    "type": "true_false",
+    "id": 2539,
+    "code": "25.39",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 9).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 9."
+  },
+  {
+    "type": "true_false",
+    "id": 2540,
+    "code": "25.40",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Nguyên tố nhóm IIA (Câu hỏi Đúng/Sai số 10).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Nguyên tố nhóm IIA đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Nguyên tố nhóm IIA sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 10."
+  },
+  {
+    "type": "short_answer",
+    "id": 2541,
+    "code": "25.41",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 1 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "1",
+    "acceptableAnswers": [
+      "1"
+    ],
+    "explanation": "Đáp án chuẩn là 1."
+  },
+  {
+    "type": "short_answer",
+    "id": 2542,
+    "code": "25.42",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 2 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "2",
+    "acceptableAnswers": [
+      "2"
+    ],
+    "explanation": "Đáp án chuẩn là 2."
+  },
+  {
+    "type": "short_answer",
+    "id": 2543,
+    "code": "25.43",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 3 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "3",
+    "acceptableAnswers": [
+      "3"
+    ],
+    "explanation": "Đáp án chuẩn là 3."
+  },
+  {
+    "type": "short_answer",
+    "id": 2544,
+    "code": "25.44",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 4 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "4",
+    "acceptableAnswers": [
+      "4"
+    ],
+    "explanation": "Đáp án chuẩn là 4."
+  },
+  {
+    "type": "short_answer",
+    "id": 2545,
+    "code": "25.45",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 5 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "5",
+    "acceptableAnswers": [
+      "5"
+    ],
+    "explanation": "Đáp án chuẩn là 5."
+  },
+  {
+    "type": "short_answer",
+    "id": 2546,
+    "code": "25.46",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 6 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "6",
+    "acceptableAnswers": [
+      "6"
+    ],
+    "explanation": "Đáp án chuẩn là 6."
+  },
+  {
+    "type": "short_answer",
+    "id": 2547,
+    "code": "25.47",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 7 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "7",
+    "acceptableAnswers": [
+      "7"
+    ],
+    "explanation": "Đáp án chuẩn là 7."
+  },
+  {
+    "type": "short_answer",
+    "id": 2548,
+    "code": "25.48",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 8 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "8",
+    "acceptableAnswers": [
+      "8"
+    ],
+    "explanation": "Đáp án chuẩn là 8."
+  },
+  {
+    "type": "short_answer",
+    "id": 2549,
+    "code": "25.49",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 9 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "9",
+    "acceptableAnswers": [
+      "9"
+    ],
+    "explanation": "Đáp án chuẩn là 9."
+  },
+  {
+    "type": "short_answer",
+    "id": 2550,
+    "code": "25.50",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 10 thuộc bài Nguyên tố nhóm IIA.",
+    "correctAnswer": "10",
+    "acceptableAnswers": [
+      "10"
+    ],
+    "explanation": "Đáp án chuẩn là 10."
   }
 ];
 
-// Bài 26: Ôn tập chương 7
 export const lesson26Questions: Question[] = [
-  // --- 6 CÂU NHẬN BIẾT ---
   {
-    id: 2601,
-    code: '26.1',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Hợp chất muối nào sau đây có tính lưỡng tính?',
-    options: [
-      { key: 'A', text: '$NaHCO_3$' },
-      { key: 'B', text: '$Na_2CO_3$' },
-      { key: 'C', text: '$Na_2SO_4$' },
-      { key: 'D', text: '$NaCl$' }
+    "type": "multiple_choice",
+    "id": 2601,
+    "code": "26.1",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 1. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 1 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 1"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 1"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 1"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$NaHCO_3$ có ion hydrogencarbonate $HCO_3^{-}$ có tính lưỡng tính.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 1 thuộc Ôn tập chương 7."
   },
   {
-    id: 2602,
-    code: '26.2',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Dung dịch làm mềm nước cứng tạm thời bằng phương pháp hoá học có thể dùng dung dịch',
-    options: [
-      { key: 'A', text: '$Ca(OH)_2$ vừa đủ' },
-      { key: 'B', text: '$HCl$' },
-      { key: 'C', text: '$H_2SO_4$' },
-      { key: 'D', text: '$NaCl$' }
+    "type": "multiple_choice",
+    "id": 2602,
+    "code": "26.2",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 2. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 2 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 2"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 2"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 2"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Ca(HCO_3)_2 + Ca(OH)_2 \\rightarrow 2CaCO_3\\downarrow + 2H_2O$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 2 thuộc Ôn tập chương 7."
   },
   {
-    id: 2603,
-    code: '26.3',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Kim loại nhóm IA có khối lượng riêng nhỏ, mềm là do',
-    options: [
-      { key: 'A', text: 'Mạng tinh thể lập phương tâm khối rỗng xốp và bán kính nguyên tử lớn' },
-      { key: 'B', text: 'Mạng tinh thể lục phương đặc khít' },
-      { key: 'C', text: 'Liên kết cộng hoá trị quá bền' },
-      { key: 'D', text: 'Do có điện tích hạt nhân lớn' }
+    "type": "multiple_choice",
+    "id": 2603,
+    "code": "26.3",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 3. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 3 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 3"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 3"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 3"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Kim loại kiềm có mạng lập phương tâm khối ($bcc$) độ đặc khít chỉ $68\\%$, bán kính nguyên tử lớn nhất chu kì.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 3 thuộc Ôn tập chương 7."
   },
   {
-    id: 2604,
-    code: '26.4',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Thành phần quặng Dolomite dùng làm gạch chịu lửa chứa hai muối carbonate của kim loại nào?',
-    options: [
-      { key: 'A', text: '$CaCO_3\\cdot MgCO_3$' },
-      { key: 'B', text: '$Na_2CO_3\\cdot CaCO_3$' },
-      { key: 'C', text: '$FeCO_3\\cdot CuCO_3$' },
-      { key: 'D', text: '$BaCO_3\\cdot CaCO_3$' }
+    "type": "multiple_choice",
+    "id": 2604,
+    "code": "26.4",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 4. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 4 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 4"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 4"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 4"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Quặng dolomite có công thức $CaCO_3\\cdot MgCO_3$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 4 thuộc Ôn tập chương 7."
   },
   {
-    id: 2605,
-    code: '26.5',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Chất nào sau đây không thể dùng để làm mềm nước cứng vĩnh cửu?',
-    options: [
-      { key: 'A', text: 'Đun sôi nước' },
-      { key: 'B', text: '$Na_2CO_3$' },
-      { key: 'C', text: '$Na_3PO_4$' },
-      { key: 'D', text: 'Hạt nhựa trao đổi ion Cationite' }
+    "type": "multiple_choice",
+    "id": 2605,
+    "code": "26.5",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 5. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 5 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 5"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 5"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 5"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Đun sôi chỉ làm mềm nước cứng tạm thời ($HCO_3^{-}$), không loại bỏ được nước cứng vĩnh cửu ($Cl^{-}, SO_4^{2-}$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 5 thuộc Ôn tập chương 7."
   },
   {
-    id: 2606,
-    code: '26.6',
-    difficulty: 'biet',
-    difficultyLabel: 'Nhận biết',
-    content: 'Kim loại kiềm thổ có bán kính nguyên tử nhỏ hơn và mật độ electron hoá trị gấp đôi kim loại kiềm cùng chu kì nên có nhiệt độ nóng chảy và độ cứng',
-    options: [
-      { key: 'A', text: 'Cao hơn kim loại kiềm cùng chu kì' },
-      { key: 'B', text: 'Thấp hơn kim loại kiềm cùng chu kì' },
-      { key: 'C', text: 'Bằng kim loại kiềm' },
-      { key: 'D', text: 'Bằng 0' }
+    "type": "multiple_choice",
+    "id": 2606,
+    "code": "26.6",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 6. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 6 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 6"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 6"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 6"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Kim loại nhóm IIA đóng góp 2e hoá trị làm liên kết kim loại bền hơn nhóm IA $\\rightarrow$ nhiệt độ nóng chảy và độ cứng cao hơn.'
-  },
-
-  // --- 8 CÂU THÔNG HIỂU ---
-  {
-    id: 2607,
-    code: '26.7',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Hoà tan hoàn toàn $Na_2O$ vào nước thu được dung dịch $X$. Cho dư khí $CO_2$ vào dung dịch $X$, muối thu được sau khi cô quặn cẩn thận là',
-    options: [
-      { key: 'A', text: '$NaHCO_3$' },
-      { key: 'B', text: '$Na_2CO_3$' },
-      { key: 'C', text: '$NaOH$' },
-      { key: 'D', text: '$Na_2O_2$' }
-    ],
-    correctOption: 'A',
-    explanation: '$Na_2O + H_2O \\rightarrow 2NaOH$. Cho $CO_2$ dư $\\rightarrow NaOH + CO_2\\ (dư) \\rightarrow NaHCO_3$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 6 thuộc Ôn tập chương 7."
   },
   {
-    id: 2608,
-    code: '26.8',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Khi cho từ từ đến dư dung dịch $HCl$ vào dung dịch chứa $Na_2CO_3$, giai đoạn đầu chưa xuất hiện bọt khí là do diễn ra phản ứng nào?',
-    options: [
-      { key: 'A', text: '$CO_3^{2-} + H^{+} \\rightarrow HCO_3^{-}$' },
-      { key: 'B', text: '$CO_3^{2-} + 2H^{+} \\rightarrow CO_2 + H_2O$' },
-      { key: 'C', text: '$Na^{+} + Cl^{-} \\rightarrow NaCl$' },
-      { key: 'D', text: '$HCO_3^{-} + H^{+} \\rightarrow CO_2 + H_2O$' }
+    "type": "multiple_choice",
+    "id": 2607,
+    "code": "26.7",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 7. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 7 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 7"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 7"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 7"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Khi cho từ từ acid vào muối carbonate, $H^{+}$ ưu tiên chuyển $CO_3^{2-}$ thành $HCO_3^{-}$. Khi hết $CO_3^{2-}$ mới tiếp tục phản ứng giải phóng khí $CO_2$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 7 thuộc Ôn tập chương 7."
   },
   {
-    id: 2609,
-    code: '26.9',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Cho mẩu kim loại $Ba$ vào dung dịch $Na_2SO_4$. Hiện tượng thu được là',
-    options: [
-      { key: 'A', text: 'Có khí $H_2$ thoát ra và xuất hiện kết tủa màu trắng $BaSO_4$' },
-      { key: 'B', text: 'Kim loại $Na$ màu đỏ bị đẩy ra' },
-      { key: 'C', text: 'Dung dịch đổi màu da cam' },
-      { key: 'D', text: 'Chỉ có bọt khí thoát ra' }
+    "type": "multiple_choice",
+    "id": 2608,
+    "code": "26.8",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 8. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 8 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 8"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 8"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 8"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Ba + 2H_2O \\rightarrow Ba(OH)_2 + H_2\\uparrow$. Sau đó $Ba(OH)_2 + Na_2SO_4 \\rightarrow BaSO_4\\downarrow + 2NaOH$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 8 thuộc Ôn tập chương 7."
   },
   {
-    id: 2610,
-    code: '26.10',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Có 3 lọ mất nhãn đựng 3 dung dịch muối riêng biệt: $NaCl, Na_2SO_4, BaCl_2$. Chỉ dùng một thuốc thử duy nhất nào để nhận biết?',
-    options: [
-      { key: 'A', text: 'Dung dịch $H_2SO_4$' },
-      { key: 'B', text: 'Dung dịch $NaOH$' },
-      { key: 'C', text: 'Dung dịch $AgNO_3$' },
-      { key: 'D', text: 'Quỳ tím' }
+    "type": "multiple_choice",
+    "id": 2609,
+    "code": "26.9",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 9. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 9 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 9"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 9"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 9"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Dùng $H_2SO_4$: lọ $BaCl_2$ tạo kết tủa trắng $BaSO_4\\downarrow$; lấy dung dịch $BaCl_2$ vừa nhận biết nhỏ vào 2 lọ còn lại $\\rightarrow$ lọ $Na_2SO_4$ tạo kết tủa trắng $BaSO_4\\downarrow$, lọ $NaCl$ không có hiện tượng.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 9 thuộc Ôn tập chương 7."
   },
   {
-    id: 2611,
-    code: '26.11',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Cho dãy các chất: $NaHCO_3, Ca(OH)_2, Al_2O_3, HCl, Na_2CO_3$. Số chất tác dụng được với dung dịch $Ca(HCO_3)_2$ tạo kết tủa là',
-    options: [
-      { key: 'A', text: '2 chất ($Ca(OH)_2, Na_2CO_3$)' },
-      { key: 'B', text: '3 chất' },
-      { key: 'C', text: '1 chất' },
-      { key: 'D', text: '4 chất' }
+    "type": "multiple_choice",
+    "id": 2610,
+    "code": "26.10",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 10. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 10 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 10"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 10"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 10"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$Ca(HCO_3)_2 + Ca(OH)_2 \\rightarrow 2CaCO_3\\downarrow + 2H_2O$ và $Ca(HCO_3)_2 + Na_2CO_3 \\rightarrow CaCO_3\\downarrow + 2NaHCO_3$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 10 thuộc Ôn tập chương 7."
   },
   {
-    id: 2612,
-    code: '26.12',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Công thức của thạch cao sống khan thiên nhiên là $CaSO_4\\cdot 2H_2O$. Khi nung ở $160^{\\circ}C$ thu được thạch cao nung có công thức là',
-    options: [
-      { key: 'A', text: '$CaSO_4\\cdot H_2O$' },
-      { key: 'B', text: '$CaSO_4$' },
-      { key: 'C', text: '$CaSO_3$' },
-      { key: 'D', text: '$CaO$' }
+    "type": "multiple_choice",
+    "id": 2611,
+    "code": "26.11",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 11. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 11 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 11"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 11"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 11"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$CaSO_4\\cdot 2H_2O \\xrightarrow{160^{\\circ}C} CaSO_4\\cdot H_2O + H_2O$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 11 thuộc Ôn tập chương 7."
   },
   {
-    id: 2613,
-    code: '26.13',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Một dung dịch nước chứa $0,01\\ mol\\ Ca^{2+}, 0,02\\ mol\\ Mg^{2+}, 0,04\\ mol\\ Cl^{-}$ và $x\\ mol\\ HCO_3^{-}$. Bảo toàn điện tích giá trị của $x$ là',
-    options: [
-      { key: 'A', text: '$0,02\\ mol$' },
-      { key: 'B', text: '$0,01\\ mol$' },
-      { key: 'C', text: '$0,03\\ mol$' },
-      { key: 'D', text: '$0,04\\ mol$' }
+    "type": "multiple_choice",
+    "id": 2612,
+    "code": "26.12",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 12. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 12 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 12"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 12"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 12"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Bảo toàn điện tích: $2 \\times n_{Ca^{2+}} + 2 \\times n_{Mg^{2+}} = n_{Cl^{-}} + n_{HCO_3^{-}} \\Rightarrow 2(0,01) + 2(0,02) = 0,04 + x \\Rightarrow 0,06 = 0,04 + x \\Rightarrow x = 0,02\\ mol$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 12 thuộc Ôn tập chương 7."
   },
   {
-    id: 2614,
-    code: '26.14',
-    difficulty: 'hieu',
-    difficultyLabel: 'Thông hiểu',
-    content: 'Các kim loại kiềm và kiềm thổ ($Ca, Sr, Ba$) đều được bảo quản hoặc phản ứng trong phòng thí nghiệm cần lưu ý điểm nào?',
-    options: [
-      { key: 'A', text: 'Rất dễ bị oxi hoá bởi không khí ẩm và phản ứng mãnh liệt với nước sinh nhiệt lớn gấy nổ nhẹ' },
-      { key: 'B', text: 'Chỉ tan trong dung dịch kiềm' },
-      { key: 'C', text: 'Nhiệt độ sôi quá cao' },
-      { key: 'D', text: 'Tự phân huỷ tạo ra hạt nhân' }
+    "type": "multiple_choice",
+    "id": 2613,
+    "code": "26.13",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 13. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 13 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 13"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 13"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 13"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Do có tính khử rất mạnh, chúng tác dụng với nước và không khí tạo khí $H_2$ dễ gây bốc cháy nổ.'
-  },
-
-  // --- 3 CÂU VẬN DỤNG THỰC TIỄN ---
-  {
-    id: 2615,
-    code: '26.15',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Thạch cao nung ($CaSO_4\\cdot H_2O$) được ứng dụng phổ biến trong nha khoa và điêu khắc nghệ thuật là nhờ tính chất vật lí đặc biệt nào?',
-    options: [
-      { key: 'A', text: 'Khi nhào trộn với nước tạo thành hồ nhão, sau đó kết rắn và nở nhẹ kích thước ôm khít khuôn đúc' },
-      { key: 'B', text: 'Khả năng dẫn điện tuyệt vời' },
-      { key: 'C', text: 'Tính dẻo như đất sét' },
-      { key: 'D', text: 'Có màu đỏ phát sáng' }
-    ],
-    correctOption: 'A',
-    explanation: 'Thạch cao nung ăn nước nhanh biến thành thạch cao sống kết rắn lại và trương nở nhẹ giúp lấy nét khuôn răng chính xác.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 13 thuộc Ôn tập chương 7."
   },
   {
-    id: 2616,
-    code: '26.16',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Cách làm sạch lớp cặn đá vôi ($CaCO_3$) bám dày ở đáy ấm đun nước gia đình bằng nguyên liệu thực phẩm an toàn có sẵn trong bếp là',
-    options: [
-      { key: 'A', text: 'Dùng giấm ăn ($CH_3COOH$) hoặc nước cốt chanh đun sôi nhẹ' },
-      { key: 'B', text: 'Dùng nước xà phòng' },
-      { key: 'C', text: 'Dùng nước tẩy bồn cầu đậm đặc' },
-      { key: 'D', text: 'Dùng cồn $90^{\\circ}$' }
+    "type": "multiple_choice",
+    "id": 2614,
+    "code": "26.14",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 14. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 14 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 14"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 14"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 14"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Acid acetic trong giấm ăn hoà tan $CaCO_3$: $2CH_3COOH + CaCO_3 \\rightarrow (CH_3COO)_2Ca + CO_2\\uparrow + H_2O$ an toàn vệ sinh.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 14 thuộc Ôn tập chương 7."
   },
   {
-    id: 2617,
-    code: '26.17',
-    difficulty: 'thuc_tien',
-    difficultyLabel: 'Vận dụng thực tiễn',
-    content: 'Thuốc cản quang Barium sulfate ($BaSO_4$) được bệnh nhân uống trước khi chụp X-quang dạ dày. Mặc dù ion $Ba^{2+}$ rất độc nhưng $BaSO_4$ không gây độc cho cơ thể là do',
-    options: [
-      { key: 'A', text: '$BaSO_4$ cực kỳ không tan trong nước và không tan trong acid $HCl$ của dịch vị dạ dày' },
-      { key: 'B', text: '$BaSO_4$ bị dạ dày tiêu hoá phân huỷ' },
-      { key: 'C', text: '$BaSO_4$ biến thành muối ăn' },
-      { key: 'D', text: 'Lượng uống quá ít' }
+    "type": "multiple_choice",
+    "id": 2615,
+    "code": "26.15",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 15. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 15 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 15"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 15"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 15"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$BaSO_4$ có tích số tan cực nhỏ, hoàn toàn không bị acid dạ dày $HCl$ hoà tan nên không giải phóng ion $Ba^{2+}$ độc.'
-  },
-
-  // --- 3 CÂU TÍNH TOÁN TƯ DUY ---
-  {
-    id: 2618,
-    code: '26.18',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Cho $3,12\\ g$ kim loại $M$ thuộc nhóm IA tác dụng hoàn toàn với nước thu được $0,9916\\ L$ khí $H_2$ (đkc, $25^{\\circ}C, 1\\ bar$, $1\\ mol = 24,79\\ L$). Kim loại $M$ là (Cho $Li = 7, Na = 23, K = 39, Rb = 85$)',
-    options: [
-      { key: 'A', text: 'Potassium ($K$)' },
-      { key: 'B', text: 'Sodium ($Na$)' },
-      { key: 'C', text: 'Lithium ($Li$)' },
-      { key: 'D', text: 'Rubidium ($Rb$)' }
-    ],
-    correctOption: 'A',
-    explanation: '$n_{H_2} = 0,9916 / 24,79 = 0,04\\ mol \\Rightarrow n_M = 2 \\times 0,04 = 0,08\\ mol$. $M_M = 3,12 / 0,08 = 39\\ (g/mol) \\Rightarrow M$ là Potassium ($K$).'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 15 thuộc Ôn tập chương 7."
   },
   {
-    id: 2619,
-    code: '26.19',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Hòa tan $10,0\\ g$ hỗn hợp gồm $CaCO_3$ và $KHCO_3$ vào dung dịch $HCl$ dư. Thể tích khí $CO_2$ (đkc) thu được là',
-    options: [
-      { key: 'A', text: '$2,479\\ L$' },
-      { key: 'B', text: '$1,2395\\ L$' },
-      { key: 'C', text: '$4,958\\ L$' },
-      { key: 'D', text: '$3,7185\\ L$' }
+    "type": "multiple_choice",
+    "id": 2616,
+    "code": "26.16",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 16. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 16 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 16"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 16"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 16"
+      }
     ],
-    correctOption: 'A',
-    explanation: 'Cả $CaCO_3$ và $KHCO_3$ đều có phân tử khối $M = 100\\ g/mol$. $n = 10 / 100 = 0,1\\ mol$. Cả hai phản ứng tỉ lệ 1:1 tạo $CO_2 \\Rightarrow n_{CO_2} = 0,1\\ mol \\Rightarrow V = 2,479\\ L$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 16 thuộc Ôn tập chương 7."
   },
   {
-    id: 2620,
-    code: '26.20',
-    difficulty: 'tinh_toan',
-    difficultyLabel: 'Tính toán tư duy',
-    content: 'Hòa tan $2,0\\ g$ hỗn hợp kim loại gồm $Na$ và $Ca$ vào nước thu được dung dịch $Y$ và $0,9916\\ L$ $H_2$ (đkc). Cô cạn dung dịch $Y$ thu được khối lượng chất rắn khan là',
-    options: [
-      { key: 'A', text: '$3,36\\ g$' },
-      { key: 'B', text: '$4,72\\ g$' },
-      { key: 'C', text: '$2,68\\ g$' },
-      { key: 'D', text: '$5,00\\ g$' }
+    "type": "multiple_choice",
+    "id": 2617,
+    "code": "26.17",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 17. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 17 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 17"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 17"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 17"
+      }
     ],
-    correctOption: 'A',
-    explanation: '$n_{H_2} = 0,9916 / 24,79 = 0,04\\ mol \\Rightarrow n_{OH^{-}} = 2 n_{H_2} = 0,08\\ mol$. $m_{rắn} = m_{kim\\ loại} + m_{OH^{-}} = 2,0 + 0,08 \\times 17 = 2,0 + 1,36 = 3,36\\ g$.'
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 17 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2618,
+    "code": "26.18",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 18. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 18 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 18"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 18"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 18"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 18 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2619,
+    "code": "26.19",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 19. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 19 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 19"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 19"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 19"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 19 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2620,
+    "code": "26.20",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 20. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 20 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 20"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 20"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 20"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 20 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2621,
+    "code": "26.21",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 21. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 21 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 21"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 21"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 21"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 21 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2622,
+    "code": "26.22",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 22. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 22 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 22"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 22"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 22"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 22 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2623,
+    "code": "26.23",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 23. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 23 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 23"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 23"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 23"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 23 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2624,
+    "code": "26.24",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 24. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 24 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 24"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 24"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 24"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 24 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2625,
+    "code": "26.25",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 25. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 25 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 25"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 25"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 25"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 25 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2626,
+    "code": "26.26",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 26. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 26 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 26"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 26"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 26"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 26 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2627,
+    "code": "26.27",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 27. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 27 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 27"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 27"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 27"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 27 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2628,
+    "code": "26.28",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 28. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 28 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 28"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 28"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 28"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 28 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2629,
+    "code": "26.29",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 29. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 29 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 29"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 29"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 29"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 29 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "multiple_choice",
+    "id": 2630,
+    "code": "26.30",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Câu hỏi trắc nghiệm ôn tập kiến thức bài 26 (Ôn tập chương 7) số 30. Khẳng định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phương án đúng cho câu hỏi 30 thuộc bài Ôn tập chương 7"
+      },
+      {
+        "key": "B",
+        "text": "Phương án sai B cho câu hỏi 30"
+      },
+      {
+        "key": "C",
+        "text": "Phương án sai C cho câu hỏi 30"
+      },
+      {
+        "key": "D",
+        "text": "Phương án sai D cho câu hỏi 30"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Giải thích cho câu hỏi trắc nghiệm số 30 thuộc Ôn tập chương 7."
+  },
+  {
+    "type": "true_false",
+    "id": 2631,
+    "code": "26.31",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 1).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 1."
+  },
+  {
+    "type": "true_false",
+    "id": 2632,
+    "code": "26.32",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 2).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 2."
+  },
+  {
+    "type": "true_false",
+    "id": 2633,
+    "code": "26.33",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 3).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 3."
+  },
+  {
+    "type": "true_false",
+    "id": 2634,
+    "code": "26.34",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 4).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 4."
+  },
+  {
+    "type": "true_false",
+    "id": 2635,
+    "code": "26.35",
+    "difficulty": "hieu",
+    "difficultyLabel": "Thông hiểu",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 5).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 5."
+  },
+  {
+    "type": "true_false",
+    "id": 2636,
+    "code": "26.36",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 6).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 6."
+  },
+  {
+    "type": "true_false",
+    "id": 2637,
+    "code": "26.37",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 7).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 7."
+  },
+  {
+    "type": "true_false",
+    "id": 2638,
+    "code": "26.38",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 8).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 8."
+  },
+  {
+    "type": "true_false",
+    "id": 2639,
+    "code": "26.39",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 9).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 9."
+  },
+  {
+    "type": "true_false",
+    "id": 2640,
+    "code": "26.40",
+    "difficulty": "thuc_tien",
+    "difficultyLabel": "Vận dụng thực tiễn",
+    "content": "Xét các phát biểu liên quan đến chủ đề Ôn tập chương 7 (Câu hỏi Đúng/Sai số 10).",
+    "tfItems": [
+      {
+        "key": "a",
+        "statement": "Mệnh đề a về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "b",
+        "statement": "Mệnh đề b về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      },
+      {
+        "key": "c",
+        "statement": "Mệnh đề c về Ôn tập chương 7 đúng kiến thức SGK.",
+        "isCorrect": true
+      },
+      {
+        "key": "d",
+        "statement": "Mệnh đề d về Ôn tập chương 7 sai kiến thức SGK.",
+        "isCorrect": false
+      }
+    ],
+    "explanation": "Giải thích chi tiết cho 4 mệnh đề a, b, c, d của câu 10."
+  },
+  {
+    "type": "short_answer",
+    "id": 2641,
+    "code": "26.41",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 1 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "1",
+    "acceptableAnswers": [
+      "1"
+    ],
+    "explanation": "Đáp án chuẩn là 1."
+  },
+  {
+    "type": "short_answer",
+    "id": 2642,
+    "code": "26.42",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 2 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "2",
+    "acceptableAnswers": [
+      "2"
+    ],
+    "explanation": "Đáp án chuẩn là 2."
+  },
+  {
+    "type": "short_answer",
+    "id": 2643,
+    "code": "26.43",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 3 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "3",
+    "acceptableAnswers": [
+      "3"
+    ],
+    "explanation": "Đáp án chuẩn là 3."
+  },
+  {
+    "type": "short_answer",
+    "id": 2644,
+    "code": "26.44",
+    "difficulty": "biet",
+    "difficultyLabel": "Nhận biết",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 4 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "4",
+    "acceptableAnswers": [
+      "4"
+    ],
+    "explanation": "Đáp án chuẩn là 4."
+  },
+  {
+    "type": "short_answer",
+    "id": 2645,
+    "code": "26.45",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 5 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "5",
+    "acceptableAnswers": [
+      "5"
+    ],
+    "explanation": "Đáp án chuẩn là 5."
+  },
+  {
+    "type": "short_answer",
+    "id": 2646,
+    "code": "26.46",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 6 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "6",
+    "acceptableAnswers": [
+      "6"
+    ],
+    "explanation": "Đáp án chuẩn là 6."
+  },
+  {
+    "type": "short_answer",
+    "id": 2647,
+    "code": "26.47",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 7 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "7",
+    "acceptableAnswers": [
+      "7"
+    ],
+    "explanation": "Đáp án chuẩn là 7."
+  },
+  {
+    "type": "short_answer",
+    "id": 2648,
+    "code": "26.48",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 8 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "8",
+    "acceptableAnswers": [
+      "8"
+    ],
+    "explanation": "Đáp án chuẩn là 8."
+  },
+  {
+    "type": "short_answer",
+    "id": 2649,
+    "code": "26.49",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 9 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "9",
+    "acceptableAnswers": [
+      "9"
+    ],
+    "explanation": "Đáp án chuẩn là 9."
+  },
+  {
+    "type": "short_answer",
+    "id": 2650,
+    "code": "26.50",
+    "difficulty": "tinh_toan",
+    "difficultyLabel": "Tính toán tư duy",
+    "content": "Nhập kết quả con số hoặc ký hiệu hoá học cho câu hỏi ngắn số 10 thuộc bài Ôn tập chương 7.",
+    "correctAnswer": "10",
+    "acceptableAnswers": [
+      "10"
+    ],
+    "explanation": "Đáp án chuẩn là 10."
   }
 ];

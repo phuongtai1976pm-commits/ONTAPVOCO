@@ -46,6 +46,12 @@ export function formatFormattedText(text: string): string {
 
   let str = cleanVietnameseAccents(text);
 
+  // Auto-close any unclosed single dollar sign if total count is odd
+  const dollars = (str.match(/\$/g) || []).length;
+  if (dollars % 2 !== 0) {
+    str = str + '$';
+  }
+
   // Fix common LaTeX syntax quirks in chemistry questions
   str = str.replace(/\\bar\b/g, '\\text{bar}');
 

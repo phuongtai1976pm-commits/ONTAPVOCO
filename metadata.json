@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Tập Hóa Học Vô Cơ - Hóa 12",
+  "description": "Trò chơi trắc nghiệm Ôn tập Hóa học Vô cơ 12 chuẩn SGK mới IUPAC 2018 với MathJax, âm thanh vỗ tay/bíp và pháo hoa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

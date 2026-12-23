@@ -548,7 +548,7 @@ export const Page3Quiz: React.FC<Page3QuizProps> = ({
             className="w-full sm:w-auto px-6 sm:px-8 py-3.5 bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-slate-100 font-extrabold text-base sm:text-lg rounded-xl shadow-lg shadow-emerald-600/30 transition-all font-serif tracking-wider uppercase flex items-center justify-center space-x-2 cursor-pointer"
           >
             <ArrowLeft className="w-5 h-5" />
-            <span>TRỜ VỀ TRANG CHỦ</span>
+            <span>TRỞ VỀ TRANG CHỦ</span>
           </button>
 
           {/* TÍNH ĐIỂM / XEM LẠI BẢNG ĐIỂM Button */}
